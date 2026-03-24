@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inner Voice Awareness → Shift</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="tool-container">
+    <section class="tool-card">
+      <div class="tool-header">
+        <p class="eyebrow">☾</p>
+        <h1>Inner Voice Awareness → Shift</h1>
+        <p class="intro">
+          Find the moment, notice the voice, and gently shift the way you respond to yourself.
+        </p>
+        <p class="sub-note">
+          You do not need the perfect example. Just begin with a moment that stayed with you.
+        </p>
+      </div>
+
+      <section class="inner-panel">
+        <div class="progress-wrap">
+          <div class="progress-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <div class="step-pill" id="stepLabel">Step 1 of 5</div>
+        </div>
+
+        <form id="toolForm">
+          <!-- STEP 1 -->
+          <section class="step active" data-step="0">
+            <h2>Find the Moment</h2>
+            <p class="step-intro">
+              Think of a recent moment that lingered with you. Choose what feels closest, or write your own.
+            </p>
+
+            <div class="moment-grid" id="momentOptions">
+              <button type="button" class="moment-card" data-value="I made a mistake">I made a mistake</button>
+              <button type="button" class="moment-card" data-value="I felt judged">I felt judged</button>
+              <button type="button" class="moment-card" data-value="I got overwhelmed">I got overwhelmed</button>
+              <button type="button" class="moment-card" data-value="I compared myself to someone">I compared myself to someone</button>
+              <button type="button" class="moment-card" data-value="I felt rejected">I felt rejected</button>
+              <button type="button" class="moment-card" data-value="I shut down">I shut down</button>
+              <button type="button" class="moment-card" data-value="I pushed myself too hard">I pushed myself too hard</button>
+              <button type="button" class="moment-card" data-value="I just felt not enough">I just felt “not enough”</button>
+            </div>
+
+            <div class="selected-moment-box">
+              <h3>Moment selected</h3>
+              <p id="selectedMomentText">No moment selected yet.</p>
+            </div>
+
+            <label for="customMoment">Or describe your own moment</label>
+            <textarea
+              id="customMoment"
+              placeholder="What happened, as simply as you can?"
+            ></textarea>
+          </section>
+
+          <!-- STEP 2 -->
+          <section class="step" data-step="1">
+            <h2>Notice the Inner Voice</h2>
+            <p class="step-intro">
+              Bring that moment to mind. What did your inner voice start saying?
+            </p>
+
+            <label for="selfTalk">What did I say to myself?</label>
+            <textarea
+              id="selfTalk"
+              placeholder="Example: I’m so stupid. I always mess things up. I should have done better..."
+            ></textarea>
+          </section>
+
+          <!-- STEP 3 -->
+          <section class="step" data-step="2">
+            <h2>Identify the Tone</h2>
+            <p class="step-intro">
+              Notice the tone of the voice. You can choose more than one.
+            </p>
+
+            <div class="options" id="toneOptions">
+              <button type="button" class="option" data-value="Critical">Critical</button>
+              <button type="button" class="option" data-value="Dismissive">Dismissive</button>
+              <button type="button" class="option" data-value="Pressuring">Pressuring</button>
+              <button type="button" class="option" data-value="Fear-based">Fear-based</button>
+              <button type="button" class="option" data-value="Shaming">Shaming</button>
+              <button type="button" class="option" data-value="Perfectionistic">Perfectionistic</button>
+            </div>
+
+            <div class="selected-tones-box">
+              <h3>What you selected</h3>
+              <p id="selectedTonesText">No tone selected yet.</p>
+            </div>
+          </section>
+
+          <!-- STEP 4 -->
+          <section class="step" data-step="3">
+            <h2>How Did It Land?</h2>
+            <p class="step-intro">
+              Notice the emotional and physical impact of the voice.
+            </p>
+
+            <label for="feeling">How did this make me feel?</label>
+            <textarea
+              id="feeling"
+              placeholder="Example: Small, ashamed, anxious, defeated, tense, overwhelmed..."
+            ></textarea>
+
+            <label for="body">What did it create in my body?</label>
+            <textarea
+              id="body"
+              placeholder="Example: Tight chest, sinking feeling, tension in my shoulders, racing thoughts, heaviness..."
+            ></textarea>
+          </section>
+
+          <!-- STEP 5 -->
+          <section class="step" data-step="4">
+            <h2>Shift the Response</h2>
+            <p class="step-intro">
+              Now respond in a way that feels more supportive, grounded, and true.
+            </p>
+
+            <label for="support">What would a supportive voice say instead?</label>
+            <textarea
+              id="support"
+              placeholder="Example: I’m human. I can be gentle with myself. One moment does not define me..."
+            ></textarea>
+
+            <div class="support-library">
+              <h3>Need help finding the words?</h3>
+              <div class="support-chips">
+                <button type="button" class="support-chip" data-text="I am allowed to be human.">I am allowed to be human.</button>
+                <button type="button" class="support-chip" data-text="One hard moment does not define me.">One hard moment does not define me.</button>
+                <button type="button" class="support-chip" data-text="I do not need to speak to myself this way.">I do not need to speak to myself this way.</button>
+                <button type="button" class="support-chip" data-text="I can respond with gentleness instead of pressure.">I can respond with gentleness instead of pressure.</button>
+                <button type="button" class="support-chip" data-text="I can slow down and meet myself with care.">I can slow down and meet myself with care.</button>
+              </div>
+            </div>
+
+            <label for="need">What do I actually need right now?</label>
+            <textarea
+              id="need"
+              placeholder="Example: Rest, reassurance, perspective, encouragement, a pause, space to breathe..."
+            ></textarea>
+          </section>
+
+          <div class="nav-buttons">
+            <button type="button" id="backBtn" class="secondary-btn">Back</button>
+            <button type="button" id="nextBtn" class="primary-btn">Next</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="result" class="result-card hidden" aria-live="polite">
+        <h2>Your Shifted Inner Voice</h2>
+
+        <div class="result-block">
+          <h3>The Moment</h3>
+          <p id="resultMoment"></p>
+        </div>
+
+        <div class="result-block">
+          <h3>What You Said to Yourself</h3>
+          <p id="resultSelfTalk"></p>
+        </div>
+
+        <div class="result-block">
+          <h3>Tone You Noticed</h3>
+          <p id="resultTone"></p>
+        </div>
+
+        <div class="result-block">
+          <h3>How It Landed Emotionally</h3>
+          <p id="resultFeeling"></p>
+        </div>
+
+        <div class="result-block">
+          <h3>What It Created in Your Body</h3>
+          <p id="resultBody"></p>
+        </div>
+
+        <div class="result-block highlight">
+          <h3>Supportive Shift</h3>
+          <p id="resultSupport"></p>
+        </div>
+
+        <div class="result-block anchor">
+          <h3>What You Need Right Now</h3>
+          <p id="resultNeed"></p>
+        </div>
+
+        <div class="result-block reflection">
+          <h3>Gentle Reflection</h3>
+          <p id="resultReflection"></p>
+        </div>
+
+        <div class="result-block grounding">
+          <h3>Grounding Prompt</h3>
+          <p id="resultGrounding"></p>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" id="copyBtn" class="primary-btn">Copy Supportive Shift</button>
+          <button type="button" id="resetBtn" class="secondary-btn">Start Again</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="copyMessage" class="copy-message">Copied</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
